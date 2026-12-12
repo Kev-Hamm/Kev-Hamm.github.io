@@ -68,8 +68,27 @@
 </script>
   <script type="module" crossorigin src="./assets/index-DsOrglRw.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-PUatevFd.css">
+<link rel="canonical" href="https://kev-hamm.github.io/">
+<meta property="og:url" content="https://kev-hamm.github.io/">
+<meta property="og:image" content="https://kev-hamm.github.io/inside/office.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kevin Hammond’s 3D office split between sunlight and darkness">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://kev-hamm.github.io/inside/office.jpg">
+<style>
+.top .inside-link { position:absolute; top:calc(max(.9rem, env(safe-area-inset-top)) + 4.2rem); left:calc(1.1rem + var(--safe-l)); background:var(--sun); min-height:44px; display:flex; align-items:center }
+.has-panel .inside-link {display:none}
+@media(max-aspect-ratio:1) {
+  .top .inside-link {top:calc(max(.9rem, env(safe-area-inset-top)) + 7.6rem);left:.8rem}
+}
+@media(max-height:600px) {
+  .top .inside-link {top:auto;bottom:calc(3.5rem + var(--safe-b));position:fixed}
+}
+</style>
 </head>
 <body>
+<noscript><style>body > :not(noscript, .plain){display:none!important}</style><a class="plain chip" href="/classic/">Kevin Hammond · View résumé</a></noscript>
 <a class="skip" href="#nav">Skip to sections</a>
 <h1 class="sr-only">Kevin Hammond, Software Engineer</h1>
 
@@ -94,7 +113,7 @@
 <div id="loader" class="loader" role="status" aria-live="polite">
   <div class="loader__inner">
     <p class="loader__name">Kevin Hammond<span class="dot">.</span></p>
-    <p class="loader__sub" id="loader-msg">Letting the evening light in…</p>
+    <p class="loader__sub" id="loader-msg">Full-stack engineer · TypeScript, Python, AWS</p>
     <div class="loader__bar" aria-hidden="true"><span id="loader-bar"></span></div>
     <a class="loader__lofi" href="/classic/">Lo-fi version</a>
   </div>
@@ -103,8 +122,9 @@
 <header class="top">
   <button class="brand" id="brand" type="button" aria-label="Kevin Hammond, back to the whole office">
     <span class="brand__name">Kevin Hammond<span class="dot">.</span></span>
-    <span class="brand__sub">Software Engineer · Austin, TX · Open to remote</span>
+    <span class="brand__sub">Full-stack engineer · TypeScript, Python, AWS</span>
   </button>
+  <a class="chip inside-link" href="/inside/">How I lit this room →</a>
   <nav id="nav" class="nav" aria-label="Sections">
     <button type="button" data-section="about" aria-controls="panel" aria-expanded="false">About</button>
     <button type="button" data-section="work" aria-controls="panel" aria-expanded="false">Work</button>

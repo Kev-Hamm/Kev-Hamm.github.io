@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fbf4e6">
+<title>Who left the lights on? · Kevin Hammond</title>
+<meta name="description" content="Slide the sunlight across Kevin Hammond’s 3D résumé and see how baked lighting works in the browser.">
+<meta property="og:title" content="Who left the lights on? · Kevin Hammond">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Slide the sunlight across my 3D résumé. Same room, same code, three textures make the difference.">
+<link rel="stylesheet" href="room.css">
+<script defer src="state.js"></script>
+<script defer src="room.js"></script>
+<link rel="canonical" href="https://kev-hamm.github.io/inside/">
+<meta property="og:url" content="https://kev-hamm.github.io/inside/">
+<meta property="og:image" content="https://kev-hamm.github.io/inside/office.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kevin Hammond’s 3D office split between sunlight and darkness">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://kev-hamm.github.io/inside/office.jpg">
+</head>
+<body>
+<header>
+  <a href="/classic/" class="name">Kevin Hammond<span>.</span></a>
+  <nav aria-label="Contact and résumé">
+    <a href="/assets/Kevin-Hammond-Resume.pdf" download>Résumé PDF</a>
+    <a class="button" href="mailto:kevhamm07@gmail.com">Email me ↗</a>
+  </nav>
+</header>
+<main>
+  <section>
+    <p class="label">Full-stack engineer &nbsp; / &nbsp; Austin, TX</p>
+    <h1>Who left the<br> lights <em>on?</em></h1>
+    <p>I’m Kevin. I owned the Genesys Community platform from UI to deployment. I build with TypeScript, Python and AWS.</p>
+    <p>I turned my office into a résumé. Slide to see how I made the sunlight stay put.</p>
+    <div class="links"><a href="/?room=1" class="button">Enter the 3D office →</a><a href="/classic/#experience">Work history</a></div>
+  </section>
+  <article aria-label="Interactive lighting comparison">
+    <div class="scene">
+      <img src="shade.webp" width="840" height="720" alt="The office with dark walls and glowing monitors when lightmaps are replaced with flat gray.">
+      <img src="sun.webp" width="840" height="720" alt="The same office with daylight on the wall and a triangle of sunlight on the floor." class="sun">
+      <span class="rule" aria-hidden="true"></span>
+      <input hidden type="range" min="0" max="100" value="62" aria-label="Reveal the sunlit room" aria-describedby="explain">
+    </div>
+    <div class="controls" hidden>
+      <button id="dark">Lights off</button>
+      <span>← Slide →</span>
+      <button id="lit">Lights on</button>
+    </div>
+    <div class="share" hidden>
+      <button class="button" id="share">Share ↗</button>
+      <button id="copy">Copy this view’s link</button>
+    </div>
+    <span role="status"></span>
+    <input type="text" readonly hidden aria-label="Link to this lighting comparison">
+    <p id="explain">Two captures of the same build. I swapped three lighting textures for flat gray on the dark side. The screens still glow. The sunlight on the floor disappears.</p>
+    <details>
+      <summary>See the lighting files</summary>
+      <p>The browser reads light and shadow from images instead of recalculating them as you turn. The trade-off: the shadows stay fixed.</p>
+      <div class="maps">
+        <a href="/models/lm_shell.webp">Walls</a>
+        <a href="/models/lm_floor.webp">Floor</a>
+        <a href="/models/lm_props.webp">Objects</a>
+      </div>
+    </details>
+  </article>
+</main>
+</body>
+</html>
